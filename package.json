@@ -1,0 +1,10 @@
+{
+    "main":  "src/index.js",
+    "description":  "Implementacion y comparacion empirica de algoritmos para la Subsecuencia Comun Mas Larga (LCS)",
+    "name":  "lcs-analisis-algoritmos",
+    "version":  "1.0.0",
+    "scripts":  {
+                    "start":  "node src/test.js \u0026\u0026 node --expose-gc src/index.js",
+                    "test":  "node src/test.js"
+                }
+}

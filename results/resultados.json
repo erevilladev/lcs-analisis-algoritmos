@@ -1,0 +1,150 @@
+{
+  "fechaEjecucion": "2026-11-22T23:24:45.285Z",
+  "entorno": {
+    "nodeVersion": "v24.15.0",
+    "plataforma": "win32",
+    "arquitectura": "x64"
+  },
+  "resultadosMicro": [
+    {
+      "longitud": 10,
+      "lcs": 5,
+      "tiempoA_ms": 0.4851,
+      "tiempoB_ms": 0.0761,
+      "tiempoC_ms": 0.0269,
+      "memA_kb": 1.781,
+      "memB_kb": 0.484,
+      "memC_kb": 0.473,
+      "llamadasA": 7231
+    },
+    {
+      "longitud": 12,
+      "lcs": 6,
+      "tiempoA_ms": 1.5455,
+      "tiempoB_ms": 0.0538,
+      "tiempoC_ms": 0.0235,
+      "memA_kb": 2.25,
+      "memB_kb": 0.438,
+      "memC_kb": 0.66,
+      "llamadasA": 84989
+    },
+    {
+      "longitud": 14,
+      "lcs": 7,
+      "tiempoA_ms": 35.0566,
+      "tiempoB_ms": 0.0442,
+      "tiempoC_ms": 0.0704,
+      "memA_kb": 2.625,
+      "memB_kb": 0.484,
+      "memC_kb": 0.879,
+      "llamadasA": 2468738
+    },
+    {
+      "longitud": 16,
+      "lcs": 8,
+      "tiempoA_ms": 14.6292,
+      "tiempoB_ms": 0.0611,
+      "tiempoC_ms": 0.0505,
+      "memA_kb": 2.813,
+      "memB_kb": 0.484,
+      "memC_kb": 1.129,
+      "llamadasA": 857016
+    },
+    {
+      "longitud": 18,
+      "lcs": 11,
+      "tiempoA_ms": 563.3261,
+      "tiempoB_ms": 0.0706,
+      "tiempoC_ms": 0.0472,
+      "memA_kb": 3.375,
+      "memB_kb": 0.516,
+      "memC_kb": 1.41,
+      "llamadasA": 34290456
+    },
+    {
+      "longitud": 20,
+      "lcs": 11,
+      "tiempoA_ms": 3428.2599,
+      "tiempoB_ms": 0.1565,
+      "tiempoC_ms": 0.044,
+      "memA_kb": 3.469,
+      "memB_kb": 0.578,
+      "memC_kb": 1.723,
+      "llamadasA": 73748756
+    }
+  ],
+  "resultadosMacro": [
+    {
+      "longitud": 100,
+      "lcs": 60,
+      "tiempoA_ms": null,
+      "tiempoB_ms": 1.7216,
+      "tiempoC_ms": 0.2185,
+      "memA_kb": null,
+      "memB_kb": 1.672,
+      "memC_kb": 39.848,
+      "heapPicoB_kb": 116.391,
+      "heapPicoC_kb": 39.848
+    },
+    {
+      "longitud": 250,
+      "lcs": 160,
+      "tiempoA_ms": null,
+      "tiempoB_ms": 3.5876,
+      "tiempoC_ms": 2.5118,
+      "memA_kb": null,
+      "memB_kb": 4.016,
+      "memC_kb": 246.098,
+      "heapPicoB_kb": 312.438,
+      "heapPicoC_kb": 246.098
+    },
+    {
+      "longitud": 500,
+      "lcs": 320,
+      "tiempoA_ms": null,
+      "tiempoB_ms": 13.1384,
+      "tiempoC_ms": 8.3307,
+      "memA_kb": null,
+      "memB_kb": 7.922,
+      "memC_kb": 980.473,
+      "heapPicoB_kb": 635.367,
+      "heapPicoC_kb": 980.473
+    },
+    {
+      "longitud": 1000,
+      "lcs": 644,
+      "tiempoA_ms": null,
+      "tiempoB_ms": 51.8736,
+      "tiempoC_ms": 22.9411,
+      "memA_kb": null,
+      "memB_kb": 15.734,
+      "memC_kb": 3914.066,
+      "heapPicoB_kb": 297.555,
+      "heapPicoC_kb": 3914.066
+    },
+    {
+      "longitud": 1500,
+      "lcs": 976,
+      "tiempoA_ms": null,
+      "tiempoB_ms": 119.613,
+      "tiempoC_ms": 66.1157,
+      "memA_kb": null,
+      "memB_kb": 23.547,
+      "memC_kb": 8800.785,
+      "heapPicoB_kb": 1012.094,
+      "heapPicoC_kb": 8800.785
+    },
+    {
+      "longitud": 2000,
+      "lcs": 1309,
+      "tiempoA_ms": null,
+      "tiempoB_ms": 205.5951,
+      "tiempoC_ms": 117.0109,
+      "memA_kb": null,
+      "memB_kb": 31.359,
+      "memC_kb": 15640.629,
+      "heapPicoB_kb": 700.938,
+      "heapPicoC_kb": 15640.629
+    }
+  ]
+}
